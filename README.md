@@ -103,7 +103,7 @@ Client and event platforms live in private repositories, so this shows only part
 
 ## Contact
 
-Available for freelance, full-stack MVPs, and client projects:
+Available for freelance and client projects:
 
 <a href="https://www.linkedin.com/in/chandan-usman-gani-163aa9321/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
 <a href="mailto:chandanusmangani@gmail.com"><img src="./assets/btn-email.svg" alt="Email me" height="40"></a>
